@@ -1,0 +1,17 @@
+.photon-intro[hidden]{display:none}
+.photon-intro{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#12314b 0,#050d1a 42%,#01040b 78%);color:#effaff;font-family:Arial,sans-serif;text-align:center}
+.photon-intro::before{content:"";position:absolute;inset:0;opacity:.55;background-image:radial-gradient(1px 1px at 15% 22%,white 99%,transparent),radial-gradient(1px 1px at 72% 35%,white 99%,transparent),radial-gradient(2px 2px at 40% 78%,#8cdfff 99%,transparent);background-size:193px 179px,281px 263px,397px 347px}
+.intro-mark{position:relative;width:min(82vw,620px);padding:100px 0;animation:photon-arrival 1.6s ease-out both}
+.intro-orbit{position:absolute;inset:12% 12%;border:1px solid #73d9ff66;border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 25px #37bfff15}
+.intro-orbit::after{content:"";position:absolute;left:17%;top:10%;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 22px 7px #60d5ff}
+.intro-orbit.second{transform:rotate(34deg);inset:18% 4%;border-color:#ffffff20;animation:photon-orbit 4.6s ease-in-out both}
+.intro-kicker{position:relative;font-size:10px;letter-spacing:.38em;color:#91c7dd}
+.intro-title{position:relative;display:block;font-size:clamp(42px,11vw,88px);font-weight:700;letter-spacing:.18em;margin:22px 0 14px;padding-left:.18em;text-shadow:0 0 40px #67ccff55}
+.intro-tagline{position:relative;font-size:13px;letter-spacing:.12em;color:#b2cbdb}
+.intro-status{position:absolute;bottom:38px;left:24px;font:10px monospace;letter-spacing:.15em;color:#7895ac}
+.intro-skip{position:absolute;right:24px;bottom:26px;border:1px solid #6e9ab1;background:#081523;color:#e8f8ff;padding:12px 18px;border-radius:3px;cursor:pointer}
+.intro-skip:focus-visible{outline:3px solid #8be4ff;outline-offset:5px}
+@keyframes photon-arrival{from{opacity:0;transform:scale(.92);filter:blur(8px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+@keyframes photon-orbit{from{transform:rotate(8deg)}to{transform:rotate(50deg)}}
+@media(prefers-reduced-motion:reduce){.intro-mark,.intro-orbit.second{animation:none}}
+@media(max-width:480px){.intro-status{bottom:90px;left:0;right:0}.intro-tagline{font-size:11px;letter-spacing:.04em}}
